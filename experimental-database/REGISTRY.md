@@ -46,3 +46,8 @@ EXP-2026-001 has a new **ordinary postselection mimic** (RT-2026-016; L-2026-036
 ## Future expansion targets
 
 The research agent should actively look for mature experimental precedents in trapped ions, neutral atoms, cavity/circuit QED, photonics, spin ensembles, and other platforms where both **record creation and sufficiently complete reversal** are controllable. Add a new candidate only when the literature supports a concrete architecture, not just a conceptual analogy.
+
+
+## Redistribution-control calculation (2026-11-30)
+
+EXP-2026-005 (L2) and potential extension of EXP-2026-001 (L3): the three-qubit record-redistribution circuit now has an exact all-CPTP prediction set under a **declared shared E2-local slot and ideal controls**, including two exact conventional mimics of the local selector comparator (eta=2 complex, eta=1 magnitude-only for fixed theta). Four local preparations with Y readout suffice to calibrate that restricted target; both S quadratures and nonlocal/multi-time nuisance calibration remain necessary. See RT-2026-020 and `experiments/REDISTRIBUTION_LOCAL_CHANNEL_CERTIFICATE_2026-11-30.md`. No device data or readiness change.
