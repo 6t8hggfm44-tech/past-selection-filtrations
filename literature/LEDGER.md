@@ -469,3 +469,13 @@ No paper is marked as a novelty threat until theorem assumptions and conclusions
 - **Date assessed:** 2026-11-23. **Preprint:** arXiv:2604.01482 submitted 2026-04-01, https://arxiv.org/abs/2604.01482 .
 - **P1 relevance:** Theoretical informationally complete multi-time process probing via a *single coherent qubit ancilla*, removing mandatory midcircuit measurement/reset from ideal probe construction, while still requiring an informationally complete intervention set. Useful possible calibration architecture for P1's memory and scheduled-process certificate.
 - **Scope:** Ideal full-tomography existence result, not a tested PSF-device calibration, a polynomial sample-complexity guarantee, or evidence against all possible unmodeled leakage/control error. Does not discuss a PSF selector. Existing result must be distinguished from our restricted Section 8 one-slot theorem, which does **not** identify a general multi-time process.
+
+
+### L-2026-043 — Ye, Liu & Ma, “Spectral tomography and echo benchmarking for arbitrary two-qubit gates” (2026)
+- **Date assessed:** 2026-11-30. Preprint 2026-11-27, arXiv:2611.36847v1, https://arxiv.org/html/2611.36847v1 . Primary HTML, abstract and introductory protocol description inspected.
+- **Overlap:** KAK-sector spectral reconstruction and sector echo benchmarking, assuming ideal local auxiliaries; hybrid estimator addresses coherent contributions missed by echo decay. Numerical demonstrations, not a PSF device experiment.
+- **Difference:** Gate spectrum/infidelity estimation does not identify the complete target-specific complex coherence across the physical record-write/inverse trajectory or exclude joint noise/memory. Useful prospective calibration component, not a full P1 certificate or selector evidence. Postdates 9.0.2; no novelty change.
+
+### L-2026-044 — Gazit, Ng & Suzuki, “Quantum process tomography via optimal design of experiments” (2019)
+- **Date assessed:** 2026-11-30. Phys. Rev. A 100, 012350 (2019-07-31), https://doi.org/10.1103/PhysRevA.100.012350 . Publisher abstract reviewed; full theorem comparison not completed.
+- **Overlap:** Quantum process estimation and nuisance-aware experimental design are established territory. The current restricted redistribution echo certificate targets one pulled-back effect and retains all compatible predictions instead of estimating a full channel. No priority claim for generic optimal tomography or effect mathematics; no change to N1–N5.
