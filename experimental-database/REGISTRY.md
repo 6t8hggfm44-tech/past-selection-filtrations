@@ -51,3 +51,7 @@ The research agent should actively look for mature experimental precedents in tr
 ## Redistribution-control calculation (2026-11-30)
 
 EXP-2026-005 (L2) and potential extension of EXP-2026-001 (L3): the three-qubit record-redistribution circuit now has an exact all-CPTP prediction set under a **declared shared E2-local slot and ideal controls**, including two exact conventional mimics of the local selector comparator (eta=2 complex, eta=1 magnitude-only for fixed theta). Four local preparations with Y readout suffice to calibrate that restricted target; both S quadratures and nonlocal/multi-time nuisance calibration remain necessary. See RT-2026-020 and `experiments/REDISTRIBUTION_LOCAL_CHANNEL_CERTIFICATE_2026-11-30.md`. No device data or readiness change.
+
+
+## Joint-environment calibration increment (2026-12-07)
+EXP-2026-005 remains L2; possible EXP-2026-001 extension remains L3. RT-2026-021 gives a complete target-image construction for an arbitrary joint E1E2 CPTP slot shared across ideal redistribution sweeps, eight real coefficients and 14 sufficient phase-sensitive calibration expectations. Two exact ordinary maps indistinguishable on all E1-block-diagonal inputs produce different echoes; one mimics eta=2. Require E1-coherent probes and common Choi constraints; no data or certified native probe schedule yet. S-coupled, hidden-mode and multi-time ordinary alternatives remain live. See experiments/REDISTRIBUTION_JOINT_ENVIRONMENT_CERTIFICATE_2026-12-07.md.
