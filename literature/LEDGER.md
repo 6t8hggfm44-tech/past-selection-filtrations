@@ -479,3 +479,13 @@ No paper is marked as a novelty threat until theorem assumptions and conclusions
 ### L-2026-044 — Gazit, Ng & Suzuki, “Quantum process tomography via optimal design of experiments” (2019)
 - **Date assessed:** 2026-11-30. Phys. Rev. A 100, 012350 (2019-07-31), https://doi.org/10.1103/PhysRevA.100.012350 . Publisher abstract reviewed; full theorem comparison not completed.
 - **Overlap:** Quantum process estimation and nuisance-aware experimental design are established territory. The current restricted redistribution echo certificate targets one pulled-back effect and retains all compatible predictions instead of estimating a full channel. No priority claim for generic optimal tomography or effect mathematics; no change to N1–N5.
+
+
+### L-2026-045 — Tang et al., “Resilience of Entangling Gates to Spatiotemporally Correlated Noise” (2026)
+- **Date assessed:** 2026-12-07; arXiv:2611.31114v1 first posted November 23, 2026. Primary HTML introduction/model inspected: https://arxiv.org/html/2611.31114v1 .
+- **Overlap:** Gate-dependent filter functions for correlated noise and average gate infidelity, to leading order in weak stationary noise; explicit spin-qubit model with rectangular switching. Supports auditing correlated noise and physical gate exposure, not merely local errors.
+- **Difference:** Average fidelity and perturbative spectra are not an all-compatible target-specific complex echo certificate. No PSF selector evidence, no inference that the toy channels in RT-2026-021 are physically present. Postdates 9.0.2; no novelty change.
+
+### L-2026-046 — Crupi, Cirac & Baccari, “Efficient Characterization of Coherent and Correlated Low-Degree Noise in Layers of Gates” (2025/2026)
+- **Date assessed:** 2026-12-07; arXiv:2507.02030 first posted July 2, 2025, revision January 8, 2026. Abstract reviewed: https://arxiv.org/abs/2507.02030 .
+- **Overlap:** Efficient characterization of correlated/coherent noise with a low-degree channel ansatz and Pauli preparations/readouts. Pre-PSF priority for this generic idea. In contrast the December 7 joint-environment echo calculation makes no low-degree channel assumption but only predicts a particular complex target family for a fixed two-qubit slot with ideal controls. It is not scalable full tomography. Related historical restricted process tomography (Milz, Pollock & Modi 2018, DOI 10.1103/PhysRevA.98.012108) and compatible Choi-set reasoning already underlie Section 8. No novelty change.
