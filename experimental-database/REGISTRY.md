@@ -55,3 +55,7 @@ EXP-2026-005 (L2) and potential extension of EXP-2026-001 (L3): the three-qubit 
 
 ## Joint-environment calibration increment (2026-12-07)
 EXP-2026-005 remains L2; possible EXP-2026-001 extension remains L3. RT-2026-021 gives a complete target-image construction for an arbitrary joint E1E2 CPTP slot shared across ideal redistribution sweeps, eight real coefficients and 14 sufficient phase-sensitive calibration expectations. Two exact ordinary maps indistinguishable on all E1-block-diagonal inputs produce different echoes; one mimics eta=2. Require E1-coherent probes and common Choi constraints; no data or certified native probe schedule yet. S-coupled, hidden-mode and multi-time ordinary alternatives remain live. See experiments/REDISTRIBUTION_JOINT_ENVIRONMENT_CERTIFICATE_2026-12-07.md.
+
+
+## Complete marginal ambiguity and joint-coherence probe (2026-12-14)
+EXP-2026-005 L2 and potential EXP-2026-001 L3 extension: RT-2026-022 proves even complete disjoint output-marginal maps can leave an exact disk of ordinary complex echoes in a shared S/E slot. A product slot input and two joint coherence quadratures supply a sufficient calibration target inside the exact marginal model. Device data, trajectory/selector-nullness, uncertain marginal support, SPAM, memory and leakage remain unverified. Preserve all compatible general joint processes; no readiness change. See experiments/REDISTRIBUTION_MARGINAL_CHANNEL_DISK_2026-12-14.md.

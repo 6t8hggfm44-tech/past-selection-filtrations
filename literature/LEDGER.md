@@ -489,3 +489,19 @@ No paper is marked as a novelty threat until theorem assumptions and conclusions
 ### L-2026-046 — Crupi, Cirac & Baccari, “Efficient Characterization of Coherent and Correlated Low-Degree Noise in Layers of Gates” (2025/2026)
 - **Date assessed:** 2026-12-07; arXiv:2507.02030 first posted July 2, 2025, revision January 8, 2026. Abstract reviewed: https://arxiv.org/abs/2507.02030 .
 - **Overlap:** Efficient characterization of correlated/coherent noise with a low-degree channel ansatz and Pauli preparations/readouts. Pre-PSF priority for this generic idea. In contrast the December 7 joint-environment echo calculation makes no low-degree channel assumption but only predicts a particular complex target family for a fixed two-qubit slot with ideal controls. It is not scalable full tomography. Related historical restricted process tomography (Milz, Pollock & Modi 2018, DOI 10.1103/PhysRevA.98.012108) and compatible Choi-set reasoning already underlie Section 8. No novelty change.
+
+
+### L-2026-047 — Liu & Wild, “Efficiently Learning Global Quantum Channels with Local Tomography” (2026)
+- **Assessed:** 2026-12-14. arXiv:2603.07037 first posted March 7, 2026; PRX Quantum 7, 043015, October 22, 2026, https://doi.org/10.1103/51mt-ghpn . Abstract and publisher excerpts inspected; full theorem audit not completed.
+- **Overlap:** Local-to-global reconstruction of Choi states using overlapping local tomography and recovery maps; polynomial sample guarantee under exponential conditional mutual information decay in 1D. Directly relevant to how one might justify a restricted joint-noise model rather than assuming independence.
+- **Difference:** RT-2026-022's exact disjoint output-marginal ambiguity is not a counterexample to their overlapping-block reconstruction theorem; no decay condition is supplied by our calibration. Their approach gives a possible conditional scaling method, not a native PSF target certificate. First posted after original PSF preprint but before 9.0.2; no novelty change.
+
+### L-2026-048 — Girling et al., “Estimation of correlations and nonseparability in quantum channels via unitarity benchmarking” (2022)
+- **Assessed:** 2026-12-14. Phys. Rev. Research 4, 023041, April 15, 2022, https://doi.org/10.1103/PhysRevResearch.4.023041 . Publisher abstract reviewed.
+- **Overlap:** Correlated unitarity measures and benchmarking beyond simultaneous randomized benchmarking; established prior art for identifying global channel correlation structure instead of treating local metrics as complete.
+- **Difference:** Those diagnostics are not the exact specific complex echo response or uncertainty-compatible set in RT-2026-022. No generic novelty claim for correlation-aware benchmarking; no N1–N5 change.
+
+### L-2026-049 — Chang et al., “Efficient direct quantum state tomography using fan-out couplings” (2026)
+- **Assessed:** 2026-12-14. npj Quantum Information, December 10, 2026, https://doi.org/10.1038/s41534-026-01419-4 . Publisher abstract reviewed; full paper unavailable.
+- **Overlap:** Selective complex state-matrix-element estimation using a single meter and fan-out couplings; reported superconducting hardware validation. Potential readout technique for RT-2026-022 joint-coherence calibration.
+- **Difference:** State readout is not channel or trajectory certification. The meter itself changes physical control exposure and may create records; no assertion of a PSF-ready implementation. Postdates 9.0.2; no novelty change.
