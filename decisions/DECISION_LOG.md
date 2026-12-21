@@ -87,6 +87,14 @@ This file records changes that affect claims, priorities, interpretation, or pub
 **Next action:** Demand a jointly PSD overlap kernel or a principled restriction to pairwise/context-specific selectors, and separately a complete dynamical path/no-signalling consistency analysis. Do not interpret an empirically uncalibrated `eta<1` two-path example as a valid universal multipath law.  
 **Reversible if:** a different, explicit multi-alternative law or restricted physically admissible state family avoids the counterexample; the algebraic no-go remains true under its original assumptions.
 
+## D-2026-011 — Reconcile faithful-triple holonomy validation
+**Date:** 2026-12-21.  
+**Previous position:** C6 proved manuscript result under faithful finite-dimensional hypotheses, with independent continuing proof audit outstanding.  
+**New position:** PSF-V-2026-003 analytically reconstructs the weighted bound, scalar-holonomy zero-gap criterion and uncertainty corollary; verified at the claim level under stated hypotheses. This is model-assisted validation with shared model ancestry, not independent human review. No change to the approved manuscript or N1–N5.  
+**Evidence/reason:** Exact edge loss identity, cycle consistency, polar-factor perturbation bounds, and alternative spectral-cycle derivation; Wolfram exact algebra and 900 random triples (including 1,800 additional near-saturation feasible completions) corroborate. A rank-deficient counterexample reinforces the explicit support restriction; an unequal-weight example defeats any blanket claim that the spectral bound improves the weighted theorem. See companion PSF-V-2026-003 and RT-2026-023.  
+**Affected:** C6 proof-audit status and P3. P1 remains open; no hardware data or selector evidence. Approved source hash matched, published PDF unavailable; use stable theorem labels for section attribution.  
+**Reversible if:** a valid counterexample under the faithful assumptions or a demonstrated proof defect appears. Novelty is a separate assessment.
+
 ## Decision template
 
 ### D-YYYY-NNN — Title
