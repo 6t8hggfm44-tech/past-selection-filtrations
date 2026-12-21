@@ -505,3 +505,11 @@ No paper is marked as a novelty threat until theorem assumptions and conclusions
 - **Assessed:** 2026-12-14. npj Quantum Information, December 10, 2026, https://doi.org/10.1038/s41534-026-01419-4 . Publisher abstract reviewed; full paper unavailable.
 - **Overlap:** Selective complex state-matrix-element estimation using a single meter and fan-out couplings; reported superconducting hardware validation. Potential readout technique for RT-2026-022 joint-coherence calibration.
 - **Difference:** State readout is not channel or trajectory certification. The meter itself changes physical control exposure and may create records; no assertion of a PSF-ready implementation. Postdates 9.0.2; no novelty change.
+
+
+### L-2026-050 — Wu, Zhang, Wang & Yuan, Efficient Hamiltonian dynamics tomography (2026)
+- **Assessed:** 2026-12-21. Published online November 28, 2026, npj Quantum Information, https://doi.org/10.1038/s41534-026-01422-9 ; related preprint first posted March 31, 2025, https://arxiv.org/abs/2503.24171 . Publisher abstract and preprint abstract inspected; full article unavailable on this run.
+- **P1 relevance:** Efficient characterization of local Hamiltonian-generated dynamics at fixed evolution time; useful candidate for independently checking logical target/control channels. This is conventional quantum characterization, not PSF-specific.
+- **Scope boundary:** Equivalent fixed-time channel reconstruction does not by itself characterize the physical branch-conditioned trajectory, inaccessible spectator/control records, or shared multi-time noise. RT-2026-009/017 already supply counterexamples to endpoint-only inference; no new claim of device certification. No novelty or readiness change.
+
+**P3 historical comparison, 2026-12-21:** Revisited Nuradha et al. (2025, https://doi.org/10.1088/1751-8121/adc645), Afham & Ferrie (2024 preprint https://arxiv.org/abs/2410.04937), and Bandeira–Singer–Spielman (2013, https://doi.org/10.1137/120875338), all already cited by 9.0.2. The twisted-cycle alternative in PSF-V-2026-003 is a specialization of standard connection-Laplacian/spectral mathematics to the absolute-trace PSD completion objective, not a priority claim. Abstract-level literature checks only; no change to N2.
