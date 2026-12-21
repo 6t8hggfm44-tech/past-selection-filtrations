@@ -1,6 +1,6 @@
 # PSF Research State
 
-**Status date:** 2026-11-16  
+**Status date:** 2026-12-21  
 **Canonical manuscript basis:** September 7, 2026 manuscript 9.0.2 — [version DOI](https://doi.org/10.5281/zenodo.22647510)  
 **Purpose:** Machine- and human-readable current epistemic state of the Past-Selection Filtrations research program.
 
@@ -138,3 +138,8 @@ A September-2026 search found no new post-September-7 paper that changes the abo
 ## 10. Change protocol
 
 Every run reads the current manuscript identity and actual approved manuscript before claim assessment, then checks supporting ledgers, open problems, decisions and the validation companion. Material changes to canonical claims, priorities or confidence require a decision-log entry. Do not edit the accepted manuscript as part of ordinary weekly reconciliation. Preserve public/private source boundaries and the separate role of the daily Executive Agent.
+
+
+## 2026-12-21 — Section 7 validation and source-location qualification
+
+P1 remains the highest-priority device problem; no native scheduled pulse/trajectory, device-specific ordinary-process calibration data or selector-null certificate was available for a genuine hardware increment this run. No shot-count optimization. Instead advance the parallel P3 claim audit. [PSF-V-2026-003](https://github.com/6t8hggfm44-tech/psf-validation/blob/main/claims/PSF-V-2026-003.md) reconstructs the faithful-triple weighted holonomy bound, scalar-unitary equality criterion and uncertainty corollary analytically. An alternative twisted-cycle spectral bound supplements the simple uniform-floor bound but is not uniformly stronger than the weighted theorem; preserve both, no priority or sharpness claim. See RT-2026-023 and D-2026-011. No change to N1–N5, manuscript approval, physical selector support or experimental readiness. The authorized accepted LaTeX hash matches the prescribed identity; the published PDF could not be retrieved. In that LaTeX the constructive-extensions section is numbered 12 (label sec:constructive-extensions), following Section 11 on operational scope; older weekly references to selector material as Section 11 should be read by stable labels post:selector-law and eq:selector-echo. Published PDF numbering not independently rechecked; no claim that its contents changed.
